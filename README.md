@@ -22,4 +22,4 @@ To be filled in after comparing prompt version 1 and version 2.
 - AI output is checked in code and must be reviewed by a person.
 
 ## Live App Link
-[To be added after deployment.](https://insurance-claim-completeness-checker-ai-dy9wsf2b6axbqnsupibayg.streamlit.app/)
+[claim checker.](https://insurance-claim-completeness-checker-ai-dy9wsf2b6axbqnsupibayg.streamlit.app/)

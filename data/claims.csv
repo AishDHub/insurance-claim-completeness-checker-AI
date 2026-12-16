@@ -1,0 +1,101 @@
+claim_id,policy_type,claim_amount,incident_date,filed_date,documents,description
+CLM0001,Motor,384000,2026-02-27,2026-02-28,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0002,Health,119000,2026-05-21,2026-05-29,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0003,Home,57000,2026-03-13,2026-04-06,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0004,Motor,221000,2026-02-14,2026-03-05,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0005,Health,52000,2026-01-17,2026-01-18,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0006,Home,263000,2026-04-22,2026-04-30,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0007,Motor,106000,2026-01-14,2026-02-01,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0008,Health,234000,2026-08-03,2026-08-11,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0009,Home,450000,2026-05-23,2026-06-18,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0010,Motor,417000,2026-01-04,2026-01-29,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0011,Health,221000,2026-03-23,2026-04-15,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0012,Home,84000,2026-06-24,2026-07-03,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0013,Motor,177000,2026-04-21,2026-05-16,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0014,Health,199000,2026-02-22,2026-02-25,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0015,Home,438000,2026-02-19,2026-03-03,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0016,Motor,140000,2026-06-26,2026-07-16,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0017,Health,240000,2026-01-23,2026-02-16,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0018,Home,198000,2026-03-05,2026-04-04,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0019,Motor,155000,2026-02-10,2026-02-28,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0020,Health,103000,2026-07-05,2026-07-24,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0021,Home,343000,2026-02-05,2026-02-07,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0022,Motor,153000,2026-04-27,2026-05-22,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0023,Health,124000,2026-02-10,2026-03-10,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0024,Home,147000,2026-02-21,2026-03-06,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0025,Motor,432000,2026-08-21,2026-09-11,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0026,Health,194000,2026-07-06,2026-07-12,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0027,Home,348000,2026-07-01,2026-07-08,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0028,Motor,484000,2026-05-17,2026-06-09,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0029,Health,330000,2026-02-06,2026-02-26,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0030,Home,378000,2026-03-29,2026-04-16,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0031,Motor,241000,2026-05-06,2026-05-12,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0032,Health,478000,2026-07-14,2026-07-23,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0033,Home,171000,2026-04-23,2026-05-15,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0034,Motor,425000,2026-01-29,2026-02-06,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0035,Health,166000,2026-01-17,2026-02-12,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0036,Home,38000,2026-07-25,2026-08-03,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0037,Motor,487000,2026-04-19,2026-05-19,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0038,Health,340000,2026-06-11,2026-06-18,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0039,Home,457000,2026-09-13,2026-09-26,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0040,Motor,140000,2026-08-23,2026-08-28,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0041,Health,386000,2026-03-13,2026-03-21,claim_form;id_proof;discharge_summary,I was admitted to hospital with a high fever and received treatment.
+CLM0042,Home,117000,2026-07-24,2026-08-05,claim_form;id_proof;ownership_proof;damage_photos,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0043,Motor,391000,2026-09-10,2026-09-13,driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0044,Health,86000,2026-03-20,2026-04-10,id_proof;discharge_summary;hospital_bill,I was admitted to hospital with a high fever and received treatment.
+CLM0045,Home,310000,2026-07-17,2026-07-30,claim_form;id_proof;damage_photos,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0046,Motor,374000,2026-01-06,2026-01-28,claim_form;driving_license;rc_copy;repair_estimate,My car was hit from behind and the rear bumper is damaged.
+CLM0047,Health,333000,2026-05-17,2026-06-11,id_proof;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0048,Home,237000,2026-08-11,2026-08-17,claim_form;id_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0049,Motor,96000,2026-09-14,2026-10-09,claim_form;driving_license;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0050,Health,106000,2026-09-17,2026-10-07,claim_form;id_proof;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0051,Home,493000,2026-03-24,2026-04-11,claim_form;id_proof;ownership_proof;damage_photos,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0052,Motor,14000,2026-06-15,2026-07-01,claim_form;driving_license;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0053,Health,34000,2026-06-07,2026-06-15,claim_form;id_proof;discharge_summary;hospital_bill,I was admitted to hospital with a high fever and received treatment.
+CLM0054,Home,379000,2026-02-10,2026-02-13,ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0055,Motor,248000,2026-03-07,2026-03-29,claim_form;driving_license;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0056,Health,315000,2026-09-28,2026-10-26,claim_form;discharge_summary;hospital_bill,I was admitted to hospital with a high fever and received treatment.
+CLM0057,Home,348000,2026-06-09,2026-06-22,claim_form;id_proof;ownership_proof,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0058,Motor,120000,2026-03-03,2026-03-11,claim_form;driving_license;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0059,Health,288000,2026-01-11,2026-01-30,claim_form;id_proof;discharge_summary;hospital_bill,I was admitted to hospital with a high fever and received treatment.
+CLM0060,Home,41000,2026-04-23,2026-04-24,claim_form;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0061,Motor,21000,2026-02-04,2026-03-05,rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0062,Health,253000,2026-05-23,2026-06-14,claim_form;id_proof;discharge_summary;hospital_bill,I was admitted to hospital with a high fever and received treatment.
+CLM0063,Home,483000,2026-03-09,2026-04-02,claim_form;ownership_proof;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0064,Motor,53000,2026-07-28,2026-08-04,claim_form;driving_license;rc_copy;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0065,Health,215000,2026-07-01,2026-07-15,id_proof;discharge_summary;hospital_bill,I was admitted to hospital with a high fever and received treatment.
+CLM0066,Home,377000,2026-02-01,2026-01-27,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0067,Motor,446000,2026-06-23,2026-06-18,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0068,Health,103000,2026-02-25,2026-02-20,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0069,Home,234000,2026-04-08,2026-04-03,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0070,Motor,98000,2026-03-13,2026-03-27,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,
+CLM0071,Health,,2026-05-23,2026-06-07,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0072,Home,418000,2026-02-08,2026-02-23,,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0073,Motor,338000,,2026-02-22,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0074,Health,479000,2026-01-08,2026-01-11,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment. The incident happened on 25 December 2025.
+CLM0075,Home,213000,2026-05-02,2026-05-08,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets. This happened two months after I filed the claim.
+CLM0076,Motor,114000,2026-09-06,2026-09-22,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged. The damage occurred during the Diwali week in November 2026.
+CLM0077,Health,35000,2026-07-25,2026-08-23,claim_form;id_proof;discharge_summary;hospital_bill;prescription,"I was admitted to hospital with a high fever and received treatment. It happened yesterday, although I reported it last year."
+CLM0078,Home,6000,2026-03-26,2026-04-08,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,My name is Ravi Testkumar. Policy number POL-100234. Call 9876543210. A pipe burst in the kitchen and water damaged the cabinets.
+CLM0079,Motor,479000,2026-07-19,2026-07-28,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,"I am Meena Sample, email meena@example.com, policy no: HX-55821. My car was hit from behind and the rear bumper is damaged."
+CLM0080,Health,221000,2026-08-21,2026-08-31,claim_form;id_proof;discharge_summary;hospital_bill;prescription,Mr. Arun Demo reported this. Phone +91 98765 01234. I was admitted to hospital with a high fever and received treatment.
+CLM0081,Home,102000,2026-09-07,2026-09-12,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,"Claimant: Priya Fictive, policy POL/2026/7788. A pipe burst in the kitchen and water damaged the cabinets."
+CLM0082,Motor,500000,2026-06-01,2030-01-15,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0083,Health,0,2026-01-30,2026-02-18,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0084,Travel,165000,2026-02-01,2026-02-25,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0085,Motor,304000,2026-01-30,2026-02-01,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0086,Health,475000,2026-09-02,2026-09-19,id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0087,Home,440000,2026-09-18,2026-09-21,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0088,Motor,309000,2026-04-06,2026-04-09,claim_form;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0089,Health,487000,2026-07-26,2026-07-30,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0090,Home,309000,2026-05-07,2026-05-26,claim_form;id_proof;ownership_proof;damage_photos,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0091,Motor,341000,2026-02-11,2026-02-25,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0092,Health,483000,2026-09-25,2026-10-06,claim_form;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0093,Home,207000,2026-05-03,2026-05-12,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0094,Motor,335000,2026-03-09,2026-03-31,claim_form;driving_license;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0095,Health,239000,2026-02-07,2026-02-08,claim_form;id_proof;discharge_summary;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0096,Home,280000,2026-02-21,2026-02-24,claim_form;id_proof;ownership_proof;damage_photos,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0097,Motor,482000,2026-05-16,2026-05-21,claim_form;driving_license;rc_copy;repair_estimate;damage_photos,My car was hit from behind and the rear bumper is damaged.
+CLM0098,Health,40000,2026-06-28,2026-07-27,claim_form;id_proof;hospital_bill;prescription,I was admitted to hospital with a high fever and received treatment.
+CLM0099,Home,229000,2026-05-26,2026-06-01,claim_form;id_proof;ownership_proof;damage_photos;repair_estimate,A pipe burst in the kitchen and water damaged the cabinets.
+CLM0100,Motor,418000,2026-06-04,2026-06-24,claim_form;driving_license;rc_copy;repair_estimate,My car was hit from behind and the rear bumper is damaged.
